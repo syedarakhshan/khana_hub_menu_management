@@ -1,0 +1,28 @@
+name: flutter_food_app
+description: A Flutter Food Menu App with Firebase Auth & Firestore
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.1.0
+  google_sign_in: ^6.2.1
+  firebase_auth: ^5.1.0
+  cloud_firestore: ^5.1.0
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.6
+  firebase_storage: ^12.1.0        # Image Firebase Storage mein upload hogi
+  image_picker: ^1.1.2             # Gallery ya Camera se image pick karo
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
